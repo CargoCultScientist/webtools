@@ -1,0 +1,4 @@
+httpx
+langchain
+langchain-community
+html2text
